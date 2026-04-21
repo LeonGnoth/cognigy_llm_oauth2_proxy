@@ -1,6 +1,31 @@
-.env
+# Ignore everything
+*
 
-# Beads / Dolt files (added by bd init)
-.dolt/
+# Allow these files
+!.gitignore
+!.dockerignore
+!Dockerfile
+!docker-compose.yml
+!pyproject.toml
+!README.md
+!env.example
+
+# Allow these directories and their contents
+!app/
+!app/**
+!tests/
+!tests/**
+!docs/
+!docs/**
+!Requirements/
+!Requirements/**
+
+# Always ignore these (even if inside allowed dirs)
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+local_credentials.env
+*credentials*
 *.db
-.beads-credential-key
+.DS_Store

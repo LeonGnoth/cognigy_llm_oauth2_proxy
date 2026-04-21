@@ -1,0 +1,27 @@
+[project]
+name = "proxy-service-holmesgpt"
+version = "0.1.0"
+description = "Transparent Auth-Bridge Proxy for Holmes GPT"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "httpx[http2]>=0.27",
+    "pydantic-settings>=2.0",
+    "azure-identity>=1.17",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "respx>=0.22",
+    "ruff>=0.5",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100

@@ -1,0 +1,12 @@
+.git
+.beads
+.claude
+.ralph
+.streb
+__pycache__
+*.pyc
+.env
+local_credentials.env
+*credentials*
+.pytest_cache
+tests
